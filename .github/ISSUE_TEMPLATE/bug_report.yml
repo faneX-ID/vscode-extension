@@ -1,0 +1,71 @@
+name: Bug Report
+description: Report a bug in the faneX-ID VSCode Extension
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: A clear and concise description of the bug
+      placeholder: Describe the bug...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Steps to reproduce the behavior
+      placeholder: |
+        1. Go to '...'
+        2. Click on '...'
+        3. See error
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What you expected to happen
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behavior
+      description: What actually happened
+    validations:
+      required: true
+  - type: dropdown
+    id: vscode-version
+    attributes:
+      label: VSCode Version
+      options:
+        - "1.80.x"
+        - "1.81.x"
+        - "1.82.x"
+        - "1.83.x"
+        - "1.84.x"
+        - "Other"
+    validations:
+      required: true
+  - type: textarea
+    id: extension-version
+    attributes:
+      label: Extension Version
+      description: Version of the faneX-ID extension
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Extension Logs
+      description: Open Output panel and select "faneX-ID Extension" from dropdown, then paste logs here
+      render: shell
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Context
+      description: Add any other context, screenshots, or information about the bug
+
